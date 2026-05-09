@@ -1,8 +1,16 @@
-2# CLAUDE.md
+# CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 @AGENTS.md
+
+## Docs First — OBRIGATÓRIO
+
+Antes de gerar qualquer código, Claude Code DEVE consultar o arquivo relevante em `/docs`. Cada área do projeto tem um documento de padrões:
+
+- **UI / componentes** → `docs/ui.md`
+
+Se um arquivo `/docs` relevante existir para a tarefa em questão, suas regras têm prioridade absoluta sobre qualquer comportamento padrão.
 
 ## Commands
 
